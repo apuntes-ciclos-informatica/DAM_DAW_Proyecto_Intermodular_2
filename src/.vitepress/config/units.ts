@@ -112,6 +112,30 @@ const s4Sidebar: DefaultTheme.SidebarItem[] = [
   },
 ]
 
+// ── Sesión 5 · Patrones
+const s5Items: DefaultTheme.SidebarItem[] = [
+  { text: 'Inicio', link: '/contenidos/' },
+  { text: '1. Creacionales (I)', link: '/contenidos/capitulo-1-creacionales-singleton' },
+  { text: '2. Creacionales (II)', link: '/contenidos/capitulo-2-creacionales-fabricas' },
+  { text: '3. MVC. MVVM', link: '/contenidos/capitulo-3-mvc-mvvm-declarative' },
+  { text: '4. Gestión de Estado', link: '/contenidos/capitulo-4-gestion-estado' },
+  { text: '5. Arquitectura Limpia (Hexagonal)', link: '/contenidos/capitulo-5-clean-architecture-hexagonal' },
+  { text: '6. Estructurales', link: '/contenidos/capitulo-6-estructurales-adapter-facade-proxy' },
+  { text: '7. Microservicios', link: '/contenidos/capitulo-7-microservicios-bff' },
+  { text: '8. De comunicación', link: '/contenidos/capitulo-8-comunicacion-api-eventos' },
+  { text: '9. De acompañamiento', link: '/contenidos/capitulo-9-sidecar-ambassador' },
+  { text: '10. De seguridad', link: '/contenidos/capitulo-10-resiliencia-seguridad' },
+  { text: '11. Proyecto final', link: '/contenidos/capitulo-11-proyecto-final' },
+]
+
+const s5Sidebar: DefaultTheme.SidebarItem[] = [
+  {
+    text: 'Patrones',
+    collapsed: false,
+    items: s5Items,
+  },
+]
+
 // ============================================================================
 // 2. REGISTRO DE UNIDADES
 // ============================================================================
@@ -198,6 +222,17 @@ export const UNITS: Record<string, UnitConfig> = {
     sidebar: s4Sidebar
   },
 
+  S5: {
+    id: 'S5',
+    code: 's5',         // → archivos en src/s5/
+    title: 'Sesión 5',
+    fullTitle: 'Sesión 5 · Patrones de Diseño',
+    siteTitle: 'Proyecto </br>intermodular II',
+    icon: '🏃',
+    navbar: [{ text: 'Guía Didáctica', link: '/' }],
+    sidebar: s5Sidebar
+  },
+
 }
 
 // ============================================================================
@@ -223,10 +258,12 @@ const S1 = { text: 'S1 — Fundamentos del Project Management', link: '/s1/conte
 const S2 = { text: 'S2 — Metodologías Ágiles. Scrum',         link: '/s2/contenidos/' }
 const S3 = { text: 'S3 — Requisitos',         link: '/s3/contenidos/' }
 const S4 = { text: 'S4 — Diagramas',         link: '/s4/contenidos/' }
+const S5 = { text: 'S5 — Patrones de Diseño',         link: '/s5/contenidos/' }
 
 export const unitNavbars: Record<string, NavGroup[]> = {
   s1: [{ text: 'Sesiones', items: [S1] }],
   s2: [{ text: 'Sesiones', items: [S1, S2] }],
   s3: [{ text: 'Sesiones', items: [S1, S2, S3] }],
   s4: [{ text: 'Sesiones', items: [S1, S2, S3, S4] }],
+  s5: [{ text: 'Sesiones', items: [S1, S2, S3, S4, S5] }],
 }
