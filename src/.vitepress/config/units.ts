@@ -95,7 +95,7 @@ const s4Items: DefaultTheme.SidebarItem[] = [
   { text: 'Inicio', link: '/contenidos/' },
   { text: '1. Arquitectura del Software', link: '/contenidos/capitulo-1-arquitectura-software' },
   { text: '2. Diagramas de alto nivel', link: '/contenidos/capitulo-2-diagramas-alto-nivel' },
-  { text: '3. Diagramas de despliegue', link: '/contenidos/capitulo-3-diagramas-infraestructura' },
+  { text: '3. Diagramas de despliegue', link: '/contenidos/capitulo-3-despliegue-infraestructura' },
   { text: '4. Diagramas de casos de uso', link: '/contenidos/capitulo-4-diagramas-cu' },
   { text: '5. Diagramas entidad relación', link: '/contenidos/capitulo-5-diagramas-er' },
   { text: '6. Diagramas de secuencia', link: '/contenidos/capitulo-6-diagramas-se' },
@@ -135,6 +135,29 @@ const s5Sidebar: DefaultTheme.SidebarItem[] = [
     items: s5Items,
   },
 ]
+
+// ── Sesión 6 · Lenguajes y herramientas de desarrollo
+const s6Items: DefaultTheme.SidebarItem[] = [
+  { text: 'Inicio', link: '/contenidos/' },
+  { text: '1. La decisión', link: '/contenidos/capitulo-1-decision' },
+  { text: '2. SGBD', link: '/contenidos/capitulo-2-sgbd' },
+  { text: '3. Licencias', link: '/contenidos/capitulo-3-licencias' },
+  { text: '4. Curvas de aprendizaje', link: '/contenidos/capitulo-4-curvas-aprendizaje' },
+  { text: '5. Lenguajes de programación', link: '/contenidos/capitulo-5-lenguajes-programacion' },
+  { text: '6. Herramientas de desarrollo', link: '/contenidos/capitulo-6-herramientas-desarrollo' },
+  { text: '7. Agentes de IA', link: '/contenidos/capitulo-7-agentes-ia' },
+  { text: '8. Matriz de decisión', link: '/contenidos/capitulo-8-matriz-decision' },
+  { text: '9. Ejemplos', link: '/contenidos/capitulo-9-ejemplo' },
+]
+
+const s6Sidebar: DefaultTheme.SidebarItem[] = [
+  {
+    text: 'Elección de herramientas',
+    collapsed: false,
+    items: s6Items,
+  },
+]
+
 
 // ============================================================================
 // 2. REGISTRO DE UNIDADES
@@ -217,7 +240,7 @@ export const UNITS: Record<string, UnitConfig> = {
     title: 'Sesión 4',
     fullTitle: 'Sesión 4 · Diagramas',
     siteTitle: 'Proyecto </br>intermodular II',
-    icon: '🏃',
+    icon: '',
     navbar: [{ text: 'Guía Didáctica', link: '/' }],
     sidebar: s4Sidebar
   },
@@ -228,9 +251,20 @@ export const UNITS: Record<string, UnitConfig> = {
     title: 'Sesión 5',
     fullTitle: 'Sesión 5 · Patrones de Diseño',
     siteTitle: 'Proyecto </br>intermodular II',
-    icon: '🏃',
+    icon: '',
     navbar: [{ text: 'Guía Didáctica', link: '/' }],
     sidebar: s5Sidebar
+  },
+
+  S6: {
+    id: 'S6',
+    code: 's6',         // → archivos en src/s6/
+    title: 'Sesión 6',
+    fullTitle: 'Sesión 6 · Elección de herramientas',
+    siteTitle: 'Proyecto </br>intermodular II',
+    icon: '',
+    navbar: [{ text: 'Guía Didáctica', link: '/' }],
+    sidebar: s6Sidebar
   },
 
 }
@@ -255,10 +289,11 @@ export function getUnitByCode(code: string): UnitConfig | undefined {
 // Al añadir la sesión 3: crear su entrada aquí copiando la lista de s2 y
 // añadiendo la nueva línea al final.
 const S1 = { text: 'S1 — Fundamentos del Project Management', link: '/s1/contenidos/' }
-const S2 = { text: 'S2 — Metodologías Ágiles. Scrum',         link: '/s2/contenidos/' }
-const S3 = { text: 'S3 — Requisitos',         link: '/s3/contenidos/' }
-const S4 = { text: 'S4 — Diagramas',         link: '/s4/contenidos/' }
-const S5 = { text: 'S5 — Patrones de Diseño',         link: '/s5/contenidos/' }
+const S2 = { text: 'S2 — Metodologías Ágiles. Scrum', link: '/s2/contenidos/' }
+const S3 = { text: 'S3 — Requisitos', link: '/s3/contenidos/' }
+const S4 = { text: 'S4 — Diagramas', link: '/s4/contenidos/' }
+const S5 = { text: 'S5 — Patrones de Diseño', link: '/s5/contenidos/' }
+const S6 = { text: 'S6 — Lenguajes y herramientas de desarrollo', link: '/s6/contenidos/' }
 
 export const unitNavbars: Record<string, NavGroup[]> = {
   s1: [{ text: 'Sesiones', items: [S1] }],
@@ -266,4 +301,5 @@ export const unitNavbars: Record<string, NavGroup[]> = {
   s3: [{ text: 'Sesiones', items: [S1, S2, S3] }],
   s4: [{ text: 'Sesiones', items: [S1, S2, S3, S4] }],
   s5: [{ text: 'Sesiones', items: [S1, S2, S3, S4, S5] }],
+  s6: [{ text: 'Sesiones', items: [S1, S2, S3, S4, S5, S6] }],
 }

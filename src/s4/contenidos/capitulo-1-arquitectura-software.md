@@ -1,6 +1,6 @@
-# Diseño de Arquitectura y Diagramas Técnicos
+# ¿Qué es la Arquitectura de Software?
 
-## 1. ¿Qué es la Arquitectura de Software? El Plano del Proyecto
+## El Plano del Proyecto
 
 ### El Error del Código Prematuro
 
