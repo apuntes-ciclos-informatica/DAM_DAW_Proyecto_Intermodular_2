@@ -1,6 +1,6 @@
 # 5. Lenguajes de programación
 
-Una de las preguntas más habituales a la hora de empezar un proyecto de desarrollo es la elección del lenguaje de programación, la herramienta principal. En ciertas ocasiones dicha elección viene dada por razones externas, por ejemplo el soporte de código legacy, y, en ese caso, las opciones de cambio son muy limitadas por no decir casi nulas (los costes se dispararían). Pero ente un proyecto nuevo, la elección del lenguaje se convierte en una pieza angular de todo. Bien es cierto que, en muchos de los sistemas actuales encabezados principalmente por arquitecturas de microservicios, la elección se diluye: muchos servicios, cada uno son sus (limitadas) responsabilidades y sus características hacen que se puedan afinar más.
+Una de las preguntas más habituales a la hora de empezar un proyecto de desarrollo es la elección del lenguaje de programación, la herramienta principal. En ciertas ocasiones dicha elección viene dada por razones externas, por ejemplo el soporte de código legacy, y, en ese caso, las opciones de cambio son muy limitadas por no decir casi nulas (los costes se dispararían). Pero ante un proyecto nuevo, la elección del lenguaje se convierte en una pieza angular de todo. Bien es cierto que, en muchos de los sistemas actuales encabezados principalmente por arquitecturas de microservicios, la elección se diluye: muchos servicios, cada uno son sus (limitadas) responsabilidades y sus características hacen que se puedan afinar más.
 
 ## El tipo de proyecto
 
@@ -8,9 +8,9 @@ Cada plataforma tiene estándares casi obligatorios:
 
  * Web (Frontend): No hay debate, necesitas JavaScript o TypeScript (que es JavaScript con control de errores de tipos, muy recomendable para proyectos serios).
  * Web (Backend / Servidores): Tienes mucha libertad. Node.js (JS/TS) si quieres usar el mismo lenguaje en toda la web; Python (Django/FastAPI) para desarrollo rápido; Go o Java/C# si buscas alto rendimiento y estructura empresarial.
- * Apps Móviles: Si buscas máximo rendimiento nativo, Swift (iOS) y Kotlin (Android). Si quieres hacer una sola app para ambos sistemas y ahorrar tiempo, Dart (con Flutter), TypeScript (con React Native) o Kotlin  Multiplatorm.
+ * Apps Móviles: Si buscas máximo rendimiento nativo, Swift (iOS) y Kotlin (Android). Si quieres hacer una sola app para ambos sistemas y ahorrar tiempo, Dart (con Flutter), TypeScript (con React Native) o Kotlin Multiplataform.
  * Inteligencia Artificial, Datos y Scripts: Python es el rey indiscutible gracias a su ecosistema de librerías (PyTorch, Pandas, TensorFlow).
- * Videojuegos y Sistemas de alto rendimiento: C# (para Unityo Godot), C++ (para Unreal Engine o sistemas embebidos) o Rust (si necesitas seguridad de memoria y máxima velocidad).
+ * Videojuegos y Sistemas de alto rendimiento: C# (para Unity o Godot), C++ (para Unreal Engine o sistemas embebidos) o Rust (si necesitas seguridad de memoria y máxima velocidad).
  
 ## Tu curva de aprendizaje y la del equipo
 

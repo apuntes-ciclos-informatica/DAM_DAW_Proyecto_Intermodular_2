@@ -15,8 +15,8 @@ xychart-beta
 ## Los tres perfiles
 
 *   **Curva suave** (productivo enseguida, techo más bajo): ej. JavaScript básico o Python. Se llega a ser útil el primer día, pero llegar a ser experto requiere años (la parte fina del último 10&nbsp; %).
-*   **Curva «de pared»** (difícil al principio, payoff enorme después): ej. **Rust, Haskell, Kubernetes, arquitectura limpia**. Al principio, cada hora es frustrante, pero una vez superada la pared, productividad a largo plazo es muy alta.
-*   **Curva «S» (estándar)**: al principio cuesta, luego mejoras rápido (zona de «muerte del valle»), y al final llega a la meseta de dominio. Es la forma real de aprender casi todo.
+*   **Curva «de pared»** (difícil al principio, beneficio neto enorme después): ej. **Rust, Haskell, Kubernetes, arquitectura limpia**. Al principio, cada hora es frustrante, pero una vez superada la pared, productividad a largo plazo es muy alta.
+*   **Curva «S» (estándar)**: al principio cuesta, luego mejoras rápido, y al final llega a la meseta de dominio. Es la forma real de aprender casi todo.
 
 ##  Cómo influyen en la elección de herramientas
 

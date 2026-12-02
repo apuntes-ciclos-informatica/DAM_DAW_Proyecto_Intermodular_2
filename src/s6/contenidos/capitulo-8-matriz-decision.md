@@ -26,4 +26,4 @@ Esta matriz es la del SGBD de **TaskFlow**. Fíjate en dos cosas: SQLite compite
 
 ### El ADR: la memoria de las decisiones
 
- Muchos equipos profesionales documentan cada decisión arquitectónica en un _ADR_ (*Architecture Decision Record*), un documento de una página que registra: _Contexto_ (¿qué problema?), _Decisión_ (¿qué elegimos?), _Consecuencias_ (¿qué ganamos y qué perdemos?). En PIM2, cada ficha de matriz de decisión puede convertirse en un mini-ADR. Es un estándar del sector.
+ Muchos equipos profesionales documentan cada decisión arquitectónica en un _ADR_ (*Architecture Decision Record*), un documento de una página que registra: _Contexto_ (¿qué problema?), _Decisión_ (¿qué elegimos?), _Consecuencias_ (¿qué ganamos y qué perdemos?). 
