@@ -159,6 +159,28 @@ const s6Sidebar: DefaultTheme.SidebarItem[] = [
 ]
 
 
+// ── Sesión 7 · Git
+const s7Items: DefaultTheme.SidebarItem[] = [
+  { text: 'Inicio', link: '/contenidos/' },
+  { text: '1. Estrategias de ramificación', link: '/contenidos/capitulo-1-estrategias' },
+  { text: '2. Estrategias de fusión', link: '/contenidos/capitulo-2-estrategias-fusion' },
+  { text: '3. Pull Request', link: '/contenidos/capitulo-3-pr' },
+  { text: '4. Conflictos', link: '/contenidos/capitulo-4-conflictos' },
+  { text: '5. Reset', link: '/contenidos/capitulo-5-reset' },
+  { text: '6. Stash', link: '/contenidos/capitulo-6-stash' },
+  { text: '7. Consejos', link: '/contenidos/capitulo-7-consejos' },
+]
+
+
+const s7Sidebar: DefaultTheme.SidebarItem[] = [
+  {
+    text: 'Git. Control de versiones',
+    collapsed: false,
+    items: s7Items,
+  },
+]
+
+
 // ============================================================================
 // 2. REGISTRO DE UNIDADES
 // ============================================================================
@@ -267,6 +289,17 @@ export const UNITS: Record<string, UnitConfig> = {
     sidebar: s6Sidebar
   },
 
+  S7: {
+    id: 'S7',
+    code: 's7',         // → archivos en src/s7/
+    title: 'Sesión 7',
+    fullTitle: 'Sesión 7 · Git. Control de versiones',
+    siteTitle: 'Proyecto </br>intermodular II',
+    icon: '',
+    navbar: [{ text: 'Guía Didáctica', link: '/' }],
+    sidebar: s7Sidebar
+  },
+
 }
 
 // ============================================================================
@@ -294,6 +327,7 @@ const S3 = { text: 'S3 — Requisitos', link: '/s3/contenidos/' }
 const S4 = { text: 'S4 — Diagramas', link: '/s4/contenidos/' }
 const S5 = { text: 'S5 — Patrones de Diseño', link: '/s5/contenidos/' }
 const S6 = { text: 'S6 — Lenguajes y herramientas de desarrollo', link: '/s6/contenidos/' }
+const S7 = { text: 'S7 — Git. Control de versiones', link: '/s7/contenidos/' }
 
 export const unitNavbars: Record<string, NavGroup[]> = {
   s1: [{ text: 'Sesiones', items: [S1] }],
@@ -302,4 +336,5 @@ export const unitNavbars: Record<string, NavGroup[]> = {
   s4: [{ text: 'Sesiones', items: [S1, S2, S3, S4] }],
   s5: [{ text: 'Sesiones', items: [S1, S2, S3, S4, S5] }],
   s6: [{ text: 'Sesiones', items: [S1, S2, S3, S4, S5, S6] }],
+  s7: [{ text: 'Sesiones', items: [S1, S2, S3, S4, S5, S6, S7] }],
 }
