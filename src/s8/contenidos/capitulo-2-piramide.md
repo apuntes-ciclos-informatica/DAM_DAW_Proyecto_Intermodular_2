@@ -25,9 +25,9 @@ graph TD
 > [!TIP] Analogía: la pirámide es una inspección de obra.
 > Los tests unitarios son el nivel: compruebas cada ladrillo con la escuadra antes de ponerlo. Los de integración son la plomada de la pared: comprueban que los ladrillos encajan entre sí. El E2E es abrir el grifo al final: si sale agua, la casa funciona; si no sale, no sabes qué ladrillo está mal. Y nadie hace la prueba del grifo 300 veces al día.
 
-La consecuencia práctica: si tus únicas pruebas son E2E, estás haciendo la prueba del grifo a todas horas y no sabrás por qué falla.
+Consecuencia: si las únicas pruebas son E2E, se haciendo la prueba del grifo a todas horas y no se sabrá por qué falla.
 
-## Test doubles: no todo puede ser real
+## _Test doubles_
 
 Un *test double* es un sustituto de una dependencia real. El nombre viene del cine: el doble de acción sustituye al actor en las escenas peligrosas. Hay cinco tipos:
 
@@ -158,10 +158,10 @@ def test_flujo_usuario():
 
 Reglas que ahorran disgustos:
 
-1. No simules lo que puedes tener de verdad y barato: una BD SQLite en memoria es más fiable que un mock de repositorio.
-2. Simula la frontera, no el interior: HTTP, reloj, correo, pasarela de pago, sistema de ficheros, aleatoriedad.
+1. No hay que simular lo que se puede tener de verdad y barato: una BD SQLite en memoria es más fiable que un mock de repositorio.
+2. Simular la frontera, no el interior: HTTP, reloj, correo, pasarela de pago, sistema de ficheros, aleatoriedad.
 3. Un mock que verifica llamadas internas acopla el test a la implementación: el test falla al refactorizar aunque el comportamiento sea correcto.
-4. Nunca un mock con lógica: si tu doble tiene `if`s, probablemente ya es un fake (y probablemente debería ser una implementación en memoria).
+4. Nunca un mock con lógica: si el doble tiene `if`s, probablemente ya es un fake (y probablemente debería ser una implementación en memoria).
 
 ## Qué merece un test (y qué no)
 
@@ -177,7 +177,8 @@ No se prueba todo. Se prueba lo que puede romperse en silencio y crear problemas
 | Casos límite: vacío, cero, negativo, máximo, nulo | Librerías de terceros |
 | Regresiones: cada bug corregido deja un test | La demo de la memoria (eso es UAT) |
 
-Y una regla de oro de proporción: **un test de regresión por bug**. Si un bug llegó a producción, la suite tenía un agujero; el test que lo cubre es la garantía de que no vuelve.
+> [!TIP] Consejo
+> Es conveniente hacer un test de regresión por bug. Si un bug llegó a producción, la suite tenía un agujero; el test que lo cubre es la garantía de que no vuelve.
 
 ## Las propiedades FIRST
 

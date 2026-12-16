@@ -18,7 +18,7 @@ Un plan de pruebas no es un documento de 40 páginas: es el contrato de calidad 
 | **8. Criterios de salida** | Cuándo se considera probado | «0 defectos críticos/altos abiertos, suite verde, cobertura ≥ 70 % en dominio» |
 | **9. Riesgos y cronograma** | Qué puede fallar y cuándo se prueba | Matriz de abajo; pruebas antes de cada hito |
 
-## Matriz de riesgos: probar primero lo que duele
+## Matriz de riesgos
 
 No todo se prueba con la misma intensidad. Se prioriza por probabilidad × impacto:
 
@@ -97,7 +97,7 @@ Un caso de prueba se escribe una vez y se ejecuta mil. Formato mínimo:
 
 ## Registro de defectos
 
-Un bug mal reportado cuesta el doble: el desarrollador tiene que reproducirlo antes de arreglarlo. En sitios com GitHub Issues hay plantillas:
+Un bug mal reportado cuesta el doble: el desarrollador tiene que reproducirlo antes de arreglarlo. En sitios com _GitHub Issues_ hay plantillas:
 
 ```markdown
 ## Descripción

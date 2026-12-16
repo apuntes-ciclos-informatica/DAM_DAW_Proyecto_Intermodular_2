@@ -1,6 +1,6 @@
 # Automatización de pruebas
 
-Una suite que solo se ejecuta cuando alguien se acuerda no protege nada. Este capítulo la conecta a dos momentos: antes del commit (lo barato) y en cada Pull Request (lo definitivo).
+Una suite que solo se ejecuta cuando alguien se acuerda no protege nada. Este capítulo la conecta a dos momentos: antes del _commit_ (lo barato) y en cada _Pull Request_ (lo definitivo).
 
 ## Nivel 0: el comando único
 
@@ -39,7 +39,7 @@ Actúa como un primer filtro local de calidad para detectar fallos antes de subi
 #### Para qué se usa habitualmente
 
 - Formato y estilo. Ejecutar herramientas como _Prettier_ o _Black_ para asegurar que todo el equipo mantiene el mismo estilo visual.
-- Análisis estático (linters). Detectar errores de sintaxis, variables sin usar o malas prácticas con herramientas como ESLint o Flake8.
+- Análisis estático (_linters_). Detectar errores de sintaxis, variables sin usar o malas prácticas con herramientas como ESLint o Flake8.
 - Seguridad. Bloquear el guardado accidental de contraseñas, tokens o claves API en el código.
 - Pruebas rápidas. Lanzar tests unitarios muy ligeros sobre los archivos modificados.
 
