@@ -180,6 +180,25 @@ const s7Sidebar: DefaultTheme.SidebarItem[] = [
   },
 ]
 
+// ── Sesión 8 · QA
+const s8Items: DefaultTheme.SidebarItem[] = [
+  { text: 'Inicio', link: '/contenidos/' },
+  { text: '1. Calidad y QA. ', link: '/contenidos/capitulo-1-calidad-qa' },
+  { text: '2. Pirámide de testing', link: '/contenidos/capitulo-2-piramide' },
+  { text: '3. TDD & BDD', link: '/contenidos/capitulo-3-tdd-bdd' },
+  { text: '4. QA con IA', link: '/contenidos/capitulo-4-qa-con-ia' },
+  { text: '5. Plan de pruebas', link: '/contenidos/capitulo-5-plan-pruebas' },
+  { text: '6. Automatización de pruebas', link: '/contenidos/capitulo-6-automatizacion' },
+]
+
+
+const s8Sidebar: DefaultTheme.SidebarItem[] = [
+  {
+    text: 'QA & Testing',
+    collapsed: false,
+    items: s8Items,
+  },
+]
 
 // ============================================================================
 // 2. REGISTRO DE UNIDADES
@@ -300,6 +319,17 @@ export const UNITS: Record<string, UnitConfig> = {
     sidebar: s7Sidebar
   },
 
+  S8: {
+    id: 'S8',
+    code: 's8',         // → archivos en src/s8/
+    title: 'Sesión 8',
+    fullTitle: 'Sesión 8 · QA & Testing',
+    siteTitle: 'Proyecto </br>intermodular II',
+    icon: '',
+    navbar: [{ text: 'Guía Didáctica', link: '/' }],
+    sidebar: s8Sidebar
+  },
+
 }
 
 // ============================================================================
@@ -328,6 +358,7 @@ const S4 = { text: 'S4 — Diagramas', link: '/s4/contenidos/' }
 const S5 = { text: 'S5 — Patrones de Diseño', link: '/s5/contenidos/' }
 const S6 = { text: 'S6 — Lenguajes y herramientas de desarrollo', link: '/s6/contenidos/' }
 const S7 = { text: 'S7 — Git. Control de versiones', link: '/s7/contenidos/' }
+const S8 = { text: 'S8 — QA & Testing', link: '/s8/contenidos/' }
 
 export const unitNavbars: Record<string, NavGroup[]> = {
   s1: [{ text: 'Sesiones', items: [S1] }],
@@ -337,4 +368,5 @@ export const unitNavbars: Record<string, NavGroup[]> = {
   s5: [{ text: 'Sesiones', items: [S1, S2, S3, S4, S5] }],
   s6: [{ text: 'Sesiones', items: [S1, S2, S3, S4, S5, S6] }],
   s7: [{ text: 'Sesiones', items: [S1, S2, S3, S4, S5, S6, S7] }],
+  s8: [{ text: 'Sesiones', items: [S1, S2, S3, S4, S5, S6, S7, S8] }],
 }
